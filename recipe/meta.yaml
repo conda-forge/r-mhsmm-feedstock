@@ -3,7 +3,7 @@
 
 package:
   name: r-mhsmm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 293544afb194934b1d58cf88c6f8c372f537745514b6e428cf83ae62e87d2bba
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
