@@ -1,18 +1,18 @@
-{% set version = "0.4.21" %}
+{% set version = "0.5.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-mhsmm
-  version: '{{ version|replace("-", "_") }}'
+  version: {{ version|replace("-", "_") }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/mhsmm_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/mhsmm/mhsmm_{{ version }}.tar.gz
-  sha256: 293544afb194934b1d58cf88c6f8c372f537745514b6e428cf83ae62e87d2bba
+  sha256: 70a4ea651c633f9ea11acee8f181d4b514ad401c9b3b2c4d2e095014a9b471bd
 
 build:
-  number: 3
+  number: 0
   rpaths:
     - lib/R/lib/
     - lib/
